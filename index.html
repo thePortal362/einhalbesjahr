@@ -29,11 +29,11 @@
                     },
                     colors: {
                         apple: {
-                            canvas: '#f5f5f7',
-                            card: '#ffffff',
-                            ink: '#1d1d1f',
+                            canvas: '#e5e5ea',
+                            card: '#e5e5ea',
+                            ink: '#e5e5ea',
                             muted: '#6e6e73',
-                            blue: '#0071e3',
+                            blue: '#f8d7da',
                             'blue-hover': '#0077ed',
                             track: '#d2d2d7',
                         }
@@ -46,8 +46,8 @@
     <style>
         /* Apple-inspired clean light canvas & typography defaults */
         html, body {
-            background-color: #f5f5f7;
-            color: #1d1d1f;
+            background-color: #030303;
+            color: #e5e5ea;
             font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
@@ -83,16 +83,16 @@
 
         /* Frosted glass surface (Apple Store style) */
         .glass-bar {
-            background: rgba(251, 251, 253, 0.78);
-            backdrop-filter: saturate(180%) blur(20px);
-            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            background: rgba(44, 44, 46, 0.58);
+            backdrop-filter: saturate(180%) blur(4px);
+            -webkit-backdrop-filter: saturate(180%) blur(4px);
             border-bottom: 1px solid rgba(0, 0, 0, 0.06);
         }
 
         .glass-pill {
-            background: rgba(255, 255, 255, 0.76);
-            backdrop-filter: saturate(180%) blur(20px);
-            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            background: rgba(44, 44, 46, 0.56);
+            backdrop-filter: saturate(180%) blur(4px);
+            -webkit-backdrop-filter: saturate(180%) blur(4px);
             border: 1px solid rgba(0, 0, 0, 0.08);
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
         }
@@ -126,14 +126,14 @@
 
         /* Dynamic Apple Blue spine progress fill */
         #timeline-progress {
-            background-color: #0071e3;
+            background-color: #f8d7da;
             box-shadow: 0 0 12px rgba(0, 113, 227, 0.28);
             transition: height 0.1s linear;
         }
 
         /* Elevated white Apple-style card */
         .timeline-item .timeline-card {
-            background-color: #ffffff;
+            background-color: #2c2c2e;
             border-radius: 26px;
             border: 1px solid rgba(0, 0, 0, 0.04);
             box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
@@ -170,14 +170,14 @@
         .timeline-node {
             position: absolute;
             transform: translate(-50%, -50%) scale(0.75);
-            background-color: #f5f5f7;
-            border: 2.5px solid #d2d2d7;
+            background-color: #e5e5ea;
+            border: 2.5px solid #e5e5ea;
             transition: all 0.55s cubic-bezier(0.22, 1, 0.36, 1);
         }
 
         .timeline-item.is-visible .timeline-node {
             transform: translate(-50%, -50%) scale(1);
-            background-color: #0071e3;
+            background-color: #140b36;
             border-color: #ffffff;
             box-shadow:
                 0 0 0 5px rgba(0, 113, 227, 0.14),
@@ -204,7 +204,7 @@
             width: 8px;
         }
         ::-webkit-scrollbar-track {
-            background: #f5f5f7;
+            background: #e5e5ea;
         }
         ::-webkit-scrollbar-thumb {
             background: #c7c7cc;
@@ -507,7 +507,7 @@
     <!-- Minimal Apple-Style Footer -->
     <footer class="border-t border-black/[0.06] py-10 text-center px-6">
         <p class="text-apple-muted text-[12px] sm:text-[13px]">
-            Chronicles of Innovation &bull; Designed with clean light surfaces &amp; smooth scroll animations
+            Mit Liebe gemacht, 20.12.2026    
         </p>
     </footer>
 
