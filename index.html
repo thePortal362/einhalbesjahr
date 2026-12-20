@@ -54,6 +54,25 @@
             overflow-x: hidden;
         }
 
+        @keyframes scrollUp {
+            0% {
+                transform: translateY(0px) scale(1);
+                /*opacity: 0;*/
+            }
+            25% {
+                transform: translateY(-20px) scale(1.1);
+                opacity: 1;
+            }
+            50% {
+                transform: translateY(0px) scale(1);
+                /*opacity: 0;*/
+            }
+        }
+
+        .infScroll {
+            animation: scrollUp 5s ease-in-out infinite;
+        }
+
         /* Tight, refined display tracking */
         .apple-display {
             letter-spacing: -0.03em;
@@ -214,7 +233,6 @@
     <!-- Minimal Airy Hero Section -->
     <header class="relative min-h-[84vh] flex flex-col items-center justify-center text-center px-6 pt-28 pb-16">
         <div class="hero-animate delay-100 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-black/[0.06] shadow-[0_2px_10px_rgba(0,0,0,0.03)] text-[12px] font-medium text-apple-muted mb-7">
-            <span class="w-1.5 h-1.5 rounded-full bg-apple-blue"></span>
             Juli 2026 -> Januar 2027
         </div>
 
@@ -230,10 +248,7 @@
 
         <!-- Gentle Scroll Cue -->
         <div class="hero-animate delay-400 mt-14 flex flex-col items-center gap-3">
-            <span class="text-[11px] uppercase tracking-[0.18em] text-apple-muted font-medium">Wisch nach oben</span>
-            <a href="#timeline" aria-label="Scroll to timeline" class="w-6 h-10 rounded-full border-[1.5px] border-[#b0b0b5] flex justify-center pt-2 hover:border-apple-blue transition-colors">
-                <div class="w-1 h-2 rounded-full bg-apple-blue animate-scroll-wheel"></div>
-            </a>
+            <span class="infScroll text-[11px] uppercase tracking-[0.18em] text-apple-muted font-medium">Wisch nach oben</span>
         </div>
     </header>
 
@@ -266,13 +281,13 @@
                             </div>
                             <div class="px-2 sm:px-3 pt-5 pb-3">
                                 <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
-                                    Humanity Walks on the Moon
+                                    Sie hat so viel zu erzähln, jedes Mal, wenn wir uns treffen
                                 </h3>
                                 <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
-                                    July 20, 1969
+                                    Etschberg und weitere
                                 </span>
                                 <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
-                                    Apollo 11 landed on the lunar surface, turning a centuries-old dream into reality and proving the power of global engineering ambition.
+                                    Big Burial, abendliche Fahrradtouren zu dir und natürlich Holger und sein wunderbarer Theorieunterricht
                                 </p>
                             </div>
                         </div>
@@ -295,129 +310,13 @@
                             </div>
                             <div class="px-2 sm:px-3 pt-5 pb-3">
                                 <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
-                                    Dawn of the Microprocessor
+                                    Hinterhof im Schatten
                                 </h3>
                                 <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
-                                    November 1971
+                                    Anfang Sommer
                                 </span>
                                 <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
-                                    Shrinking room-sized computing power onto a single silicon chip ignited the personal computing revolution and transformed every industry.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Milestone 3: Left -->
-                <article class="timeline-item relative flex flex-col md:flex-row md:justify-start items-start md:items-center group">
-                    <div class="timeline-node left-5 md:left-1/2 top-10 md:top-1/2 w-[18px] h-[18px] rounded-full z-20"></div>
-                    <div class="w-full pl-12 md:pl-0 md:w-[calc(50%-2.75rem)]">
-                        <div class="timeline-card p-3 sm:p-4 overflow-hidden">
-                            <div class="relative aspect-[16/10] w-full overflow-hidden rounded-[18px] bg-[#ececf1]">
-                                <img
-                                    src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=85"
-                                    alt="Global network connecting continents"
-                                    class="card-img w-full h-full object-cover"
-                                    loading="lazy"
-                                    onerror="this.onerror=null;this.src='https://placehold.co/1000x625/e8e8ed/1d1d1f?text=World+Wide+Web';"
-                                >
-                            </div>
-                            <div class="px-2 sm:px-3 pt-5 pb-3">
-                                <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
-                                    The World Wide Web Opens
-                                </h3>
-                                <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
-                                    August 1991
-                                </span>
-                                <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
-                                    Hyperlinks and open protocols knitted isolated computers into a living library of human knowledge accessible from anywhere on Earth.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Milestone 4: Right -->
-                <article class="timeline-item relative flex flex-col md:flex-row md:justify-end items-start md:items-center group">
-                    <div class="timeline-node left-5 md:left-1/2 top-10 md:top-1/2 w-[18px] h-[18px] rounded-full z-20"></div>
-                    <div class="w-full pl-12 md:pl-0 md:w-[calc(50%-2.75rem)]">
-                        <div class="timeline-card p-3 sm:p-4 overflow-hidden">
-                            <div class="relative aspect-[16/10] w-full overflow-hidden rounded-[18px] bg-[#ececf1]">
-                                <img
-                                    src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1000&q=85"
-                                    alt="Minimalist smartphone device"
-                                    class="card-img w-full h-full object-cover"
-                                    loading="lazy"
-                                    onerror="this.onerror=null;this.src='https://placehold.co/1000x625/e8e8ed/1d1d1f?text=Smartphone+Revolution';"
-                                >
-                            </div>
-                            <div class="px-2 sm:px-3 pt-5 pb-3">
-                                <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
-                                    The Pocket Supercomputer
-                                </h3>
-                                <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
-                                    January 2007
-                                </span>
-                                <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
-                                    Multi-touch smartphones placed high-speed connectivity, cameras, navigation, and software ecosystems straight into billions of pockets.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Milestone 5: Left -->
-                <article class="timeline-item relative flex flex-col md:flex-row md:justify-start items-start md:items-center group">
-                    <div class="timeline-node left-5 md:left-1/2 top-10 md:top-1/2 w-[18px] h-[18px] rounded-full z-20"></div>
-                    <div class="w-full pl-12 md:pl-0 md:w-[calc(50%-2.75rem)]">
-                        <div class="timeline-card p-3 sm:p-4 overflow-hidden">
-                            <div class="relative aspect-[16/10] w-full overflow-hidden rounded-[18px] bg-[#ececf1]">
-                                <img
-                                    src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=85"
-                                    alt="Clean energy solar panel array"
-                                    class="card-img w-full h-full object-cover"
-                                    loading="lazy"
-                                    onerror="this.onerror=null;this.src='https://placehold.co/1000x625/e8e8ed/1d1d1f?text=Clean+Energy+Surge';"
-                                >
-                            </div>
-                            <div class="px-2 sm:px-3 pt-5 pb-3">
-                                <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
-                                    Breakthrough in Clean Energy
-                                </h3>
-                                <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
-                                    2016 — 2020
-                                </span>
-                                <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
-                                    Solar efficiency and grid-scale battery storage plummeted in cost, making renewable power the fastest-growing energy source worldwide.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Milestone 6: Right -->
-                <article class="timeline-item relative flex flex-col md:flex-row md:justify-end items-start md:items-center group">
-                    <div class="timeline-node left-5 md:left-1/2 top-10 md:top-1/2 w-[18px] h-[18px] rounded-full z-20"></div>
-                    <div class="w-full pl-12 md:pl-0 md:w-[calc(50%-2.75rem)]">
-                        <div class="timeline-card p-3 sm:p-4 overflow-hidden">
-                            <div class="relative aspect-[16/10] w-full overflow-hidden rounded-[18px] bg-[#ececf1]">
-                                <img
-                                    src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1000&q=85"
-                                    alt="Deep space nebula and distant galaxies"
-                                    class="card-img w-full h-full object-cover"
-                                    loading="lazy"
-                                    onerror="this.onerror=null;this.src='https://placehold.co/1000x625/e8e8ed/1d1d1f?text=Deep+Space+Telescope';"
-                                >
-                            </div>
-                            <div class="px-2 sm:px-3 pt-5 pb-3">
-                                <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
-                                    Seeing the Earliest Galaxies
-                                </h3>
-                                <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
-                                    July 2022
-                                </span>
-                                <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
-                                    Infrared space telescopes peeled back billions of years of cosmic dust, delivering breathtaking portraits of the universe's infancy.
+                                    Auf meinem Balkon sitzen, oder im Garten während die Sonne scheint. Du legst deine Beine auf meine Oberschenkel und schaust zur Sonne
                                 </p>
                             </div>
                         </div>
@@ -440,19 +339,167 @@
                             </div>
                             <div class="px-2 sm:px-3 pt-5 pb-3">
                                 <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
-                                    The Age of Generative AI
+                                    Ja, ich glaub, sie mag mich echt
                                 </h3>
                                 <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
-                                    2024 — Present
+                                    Ende Juni
                                 </span>
                                 <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
-                                    Multimodal artificial intelligence began reasoning, coding, and collaborating beside humans to accelerate science and creative discovery.
+                                    Klassenzelten, eine Woche lang vor der Schule saufen und Anfang der Sommerferien, Hanna und Frieda fragen ob ich dich mag
                                 </p>
                             </div>
                         </div>
                     </div>
                 </article>
 
+
+                <!-- Milestone 3: Left -->
+                <article class="timeline-item relative flex flex-col md:flex-row md:justify-end items-start md:items-center group">
+                    <div class="timeline-node left-5 md:left-1/2 top-10 md:top-1/2 w-[18px] h-[18px] rounded-full z-20"></div>
+                    <div class="w-full pl-12 md:pl-0 md:w-[calc(50%-2.75rem)]">
+                        <div class="timeline-card p-3 sm:p-4 overflow-hidden">
+                            <div class="relative aspect-[16/10] w-full overflow-hidden rounded-[18px] bg-[#ececf1]">
+                                <img
+                                    src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=85"
+                                    alt="Global network connecting continents"
+                                    class="card-img w-full h-full object-cover"
+                                    loading="lazy"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/1000x625/e8e8ed/1d1d1f?text=World+Wide+Web';"
+                                >
+                            </div>
+                            <div class="px-2 sm:px-3 pt-5 pb-3">
+                                <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
+                                    Weiß, ich werd dich wiederseh'n, wenn ich nur wüsste, wann
+                                </h3>
+                                <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
+                                    Ende der Sommerferien
+                                </span>
+                                <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
+                                    Nachdem ich in Italien war sehen wir uns endlich wieder, es ist mein Geburtstag und ich kann endlich wieder deine Wärme spüren    
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Milestone 4: Right -->
+                <article class="timeline-item relative flex flex-col md:flex-row md:justify-start items-start md:items-center group">
+                    <div class="timeline-node left-5 md:left-1/2 top-10 md:top-1/2 w-[18px] h-[18px] rounded-full z-20"></div>
+                    <div class="w-full pl-12 md:pl-0 md:w-[calc(50%-2.75rem)]">
+                        <div class="timeline-card p-3 sm:p-4 overflow-hidden">
+                            <div class="relative aspect-[16/10] w-full overflow-hidden rounded-[18px] bg-[#ececf1]">
+                                <img
+                                    src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1000&q=85"
+                                    alt="Minimalist smartphone device"
+                                    class="card-img w-full h-full object-cover"
+                                    loading="lazy"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/1000x625/e8e8ed/1d1d1f?text=Smartphone+Revolution';"
+                                >
+                            </div>
+                            <div class="px-2 sm:px-3 pt-5 pb-3">
+                                <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
+                                    Sommergewitter in mei'm Block
+                                </h3>
+                                <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
+                                    September bis Oktober
+                                </span>
+                                <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
+                                    Zusammen Fahrstunden bei Holger, diesmal sogar Praxis, die Kuseler Messe und natürlich Blumen. Im Oktober bekommen wir dann beide unsere Führerscheine
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Milestone 5: Left -->
+                <article class="timeline-item relative flex flex-col md:flex-row md:justify-end items-start md:items-center group">
+                    <div class="timeline-node left-5 md:left-1/2 top-10 md:top-1/2 w-[18px] h-[18px] rounded-full z-20"></div>
+                    <div class="w-full pl-12 md:pl-0 md:w-[calc(50%-2.75rem)]">
+                        <div class="timeline-card p-3 sm:p-4 overflow-hidden">
+                            <div class="relative aspect-[16/10] w-full overflow-hidden rounded-[18px] bg-[#ececf1]">
+                                <img
+                                    src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1000&q=85"
+                                    alt="Clean energy solar panel array"
+                                    class="card-img w-full h-full object-cover"
+                                    loading="lazy"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/1000x625/e8e8ed/1d1d1f?text=Clean+Energy+Surge';"
+                                >
+                            </div>
+                            <div class="px-2 sm:px-3 pt-5 pb-3">
+                                <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
+                                    Sommer 50 ccm, mach' Wheelies über Mehringdamm
+                                </h3>
+                                <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
+                                    Ende Oktober
+                                </span>
+                                <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
+                                    Ich wechsle die Schule und wir fahren ab jetzt zusammen immer morgens, stoppen jedes mal noch kurz am Wasgau und Treffen gehen einfacher
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Milestone 6: Right -->
+                <article class="timeline-item relative flex flex-col md:flex-row md:justify-start items-start md:items-center group">
+                    <div class="timeline-node left-5 md:left-1/2 top-10 md:top-1/2 w-[18px] h-[18px] rounded-full z-20"></div>
+                    <div class="w-full pl-12 md:pl-0 md:w-[calc(50%-2.75rem)]">
+                        <div class="timeline-card p-3 sm:p-4 overflow-hidden">
+                            <div class="relative aspect-[16/10] w-full overflow-hidden rounded-[18px] bg-[#ececf1]">
+                                <img
+                                    src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1000&q=85"
+                                    alt="Deep space nebula and distant galaxies"
+                                    class="card-img w-full h-full object-cover"
+                                    loading="lazy"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/1000x625/e8e8ed/1d1d1f?text=Deep+Space+Telescope';"
+                                >
+                            </div>
+                            <div class="px-2 sm:px-3 pt-5 pb-3">
+                                <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
+                                    Kanns nicht warten, dich zu sehen
+                                </h3>
+                                <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
+                                    Winter
+                                </span>
+                                <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
+                                    Es wird kälter und ich spüre die Wärme die du mir gibst noch stärker als vorher, wir trinken Tee und schauen Weinachtsfilme in deinem Cozy-Zimmer
+                                </p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </article>
+                <!-- Milestone 6: Right -->
+                <article class="timeline-item relative flex flex-col md:flex-row md:justify-end items-start md:items-center group">
+                    <div class="timeline-node left-5 md:left-1/2 top-10 md:top-1/2 w-[18px] h-[18px] rounded-full z-20"></div>
+                    <div class="w-full pl-12 md:pl-0 md:w-[calc(50%-2.75rem)]">
+                        <div class="timeline-card p-3 sm:p-4 overflow-hidden">
+                            <div class="relative aspect-[16/10] w-full overflow-hidden rounded-[18px] bg-[#ececf1]">
+                                <img
+                                    src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1000&q=85"
+                                    alt="Deep space nebula and distant galaxies"
+                                    class="card-img w-full h-full object-cover"
+                                    loading="lazy"
+                                    onerror="this.onerror=null;this.src='https://placehold.co/1000x625/e8e8ed/1d1d1f?text=Deep+Space+Telescope';"
+                                >
+                            </div>
+                            <div class="px-2 sm:px-3 pt-5 pb-3">
+                                <h3 class="apple-headline text-[21px] sm:text-[24px] font-semibold text-apple-ink leading-[1.2] mb-2.5">
+                                    So viel schon erlebt, viel Jahre spieln sich in mein Kopf ab
+                                </h3>
+                                <span class="inline-block px-3 py-1 rounded-full text-[12px] font-medium bg-apple-blue/10 text-apple-blue mb-3">
+                                    Für immer
+                                </span>
+                                <p class="text-apple-muted text-[14px] sm:text-[15px] leading-[1.55]">
+                                    Wir haben so viel erlebt, dass ich hier nicht alles hinschreiben konnte, und ich hoffe, dass ich noch viel mehr mit dir erleben darf
+                                </p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </article>
+
+                
             </div>
         </div>
     </main>
@@ -473,7 +520,7 @@
         <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="m18 15-6-6-6 6"/>
         </svg>
-        <span>Top</span>
+        <span>Nach oben</span>
     </button>
 
     <!-- Interactive JavaScript -->
