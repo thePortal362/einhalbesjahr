@@ -60,6 +60,20 @@
                 0 0 64px #f8d7da;
         }
 
+        footer {
+            background-color: #f8d7da12;
+        }
+
+        .footer-text {
+            transform: scale(1);
+            transition: 1s;
+        }
+
+        .footer-text:active {
+            transform: scale(2);
+            transition: 1s;
+        }
+
         @keyframes scrollUp {
             0% {
                 transform: translateY(40px) scale(1);
@@ -95,10 +109,11 @@
 
         /* Frosted glass surface (Apple Store style) */
         .glass-bar {
-            background: rgba(44, 44, 46, 0.05);
+            background: #f8d7da22;
             backdrop-filter: saturate(180%) blur(3px);
             -webkit-backdrop-filter: saturate(180%) blur(3px);
             border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: 0 0 24px #f8d7da;
         }
 
         .glass-pill {
@@ -522,7 +537,7 @@
 
     <!-- Minimal Apple-Style Footer -->
     <footer class="border-t border-black/[0.06] py-10 text-center px-6">
-        <p class="text-apple-muted text-[12px] sm:text-[13px]">
+        <p tabindex="0" class="text-apple-muted text-[12px] sm:text-[13px] footer-text">
             Mit Liebe gemacht, 20.12.2026    
         </p>
     </footer>
